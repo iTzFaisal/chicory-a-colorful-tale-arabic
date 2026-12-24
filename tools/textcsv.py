@@ -80,4 +80,5 @@ def apply(data, arabic):
     assert not unknown, f"ids not in the game: {sorted(unknown)[:5]}"
     for k, v in arabic.items():
         en[k][ENGLISH] = shape_text(v)
+    # the header must stay "English": the game looks it up by that name and hangs at boot without it
     return dump(rows)

@@ -5,13 +5,13 @@
  "build_id": "5D58CE70122F7024CA79114E036239B3A020CF34",
  "ips": {
   "file": "5D58CE70122F7024CA79114E036239B3A020CF34.ips",
-  "sha256": "88a0dee8007268190d5efe5591a970cabda2f6dfa63ecf2a560d4571dce4de43"
+  "sha256": "79bdf3e3821b77e3a8e0bc75ce1cebeb4d0c2463d37f424284db50e0f10eccdc"
  },
  "files": [
   {
    "path": "data/text.csv",
    "source": "3fc2f9baf8d953d9a059b77c2e202e55cac4cfd509173902b2a2e33e2118d74c",
-   "sha256": "8f48a959fba4fc41c9a93b13a8ce162d90feb1a4f6550ab6f6eb42c173be0ca9",
+   "sha256": "9a51aec816c20a6a5f106721787b4050ceadb6eb5226b7017e841a8c42c8d83c",
    "segments": [
     [
      0,
@@ -23,7 +23,7 @@
   {
    "path": "game.win",
    "source": "4a62b4ff39d035fa7234cfb013d3fd9077b446c2ac2ebcbef41dd36b81707b94",
-   "sha256": "e1d41e471adecc77b4593c2e3bed7d7477f5e1701f9dfaa5179e4224b44dcf36",
+   "sha256": "331a1aa57235fc8a689416d9e975c076d99ad3db84642d20de830be149ca0993",
    "segments": [
     [
      0,

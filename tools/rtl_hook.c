@@ -11,6 +11,9 @@
  *               typewriter effect runs right to left and lines are right-aligned. Per-character effects (colour, shake)
  *               stay on their letters because the character index does not change.
  *
+ * char_hook   - the effects that place a text letter by letter (title, overlay): string_char_at gives
+ *               the letters from the other end.
+ *
  * name_hook   - name entry screen, one slot per letter: slots are filled from the right when the name is Arabic.
  *
  * Only position-independent code, no data sections (tools/exefs_patch.py checks). */
@@ -158,6 +161,20 @@ __attribute__((section(".text.draw_hook"), used)) void draw_hook(YYValue *x, con
         x->v.d = 2 * number(centre) - number(x);
         x->kind = 0;
     }
+}
+
+/* args of string_char_at(text, index) -> the index to use; `mirrored` is scratch space */
+__attribute__((section(".text.char_hook"), used)) const YYValue *char_hook(const YYValue *const *args, YYValue *mirrored)
+{
+    const u8 *p = string_of(args[0]);
+    int n = 0;
+    if (!arabic_utf8(p)) return args[1];
+    for (; *p; p++)
+        if ((*p & 0xC0) != 0x80) n++;
+    mirrored->v.d = n + 1 - number(args[1]);
+    mirrored->flags = 0;
+    mirrored->kind = 0;
+    return mirrored;
 }
 
 /* x of a slot, the name, room_width: the row of slots is centred in the room */

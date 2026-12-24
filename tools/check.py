@@ -55,9 +55,8 @@ def check(en, ar):
             warn.append(f"long: {len(w)} -> {len(v)}")
         if (e[:1] == " ") != (p[:1] == " ") or (e[-1:] == " ") != (p[-1:] == " "):
             err.append("leading/trailing space must match")
-        for ch in "><":
-            if TAG.sub("", p).count(ch) != TAG.sub("", e).count(ch):
-                err.append(f"number of {ch} differs")
+        if len(re.findall("[<>]", TAG.sub("", p))) != len(re.findall("[<>]", TAG.sub("", e))):
+            err.append("number of arrows < > differs")
         if re.search(r"[A-Za-z]{3}", w) and not AR.search(v) and v != w:
             err.append("no Arabic")
         if v == w and re.search(r"[A-Za-z]{3}", w):

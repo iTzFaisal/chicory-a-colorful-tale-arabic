@@ -119,14 +119,14 @@ def logo(name, frame, glyphs, width):
 def subtitle(frame, glyphs, width, n):
     k = min(n, [0, 2, 4, 6, 8, 10, n, n, n, n][frame])
     pop = .5 if k < n else 0
-    m = layer(glyphs, width, (W - 372, 361), .1, ([1] * k + [pop] + [0] * n)[:n])
+    m = layer(glyphs, width, (W - 386, 339), .05, ([1] * k + [pop] + [0] * n)[:n])
     return down(fat(m, .6))
 
 
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     big, bw = glyph_masks("هندباء", 113, 800)
-    sub, sw = glyph_masks("حكاية ملونة", 52, 800)
+    sub, sw = glyph_masks("حكاية ملونة", 43, 800)
     for p in sorted(IN.glob("*.png")):
         name, frame = p.stem.rsplit("_", 1)
         a = subtitle(int(frame), sub, sw, len(sub)) if name == "sprLogo_2" else logo(name, int(frame), big, bw)

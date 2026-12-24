@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.bsdiff binary
+*.ips binary
+*.bin binary
+*.ttf binary
+*.png binary

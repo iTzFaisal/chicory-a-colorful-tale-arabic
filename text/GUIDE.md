@@ -51,3 +51,8 @@ governs أنت + verb. Groups: masculine plural. Player answers ("Dog" choices) 
 - `>` and `<` arrows stay on the same words' outer side: `This way to#Continue >` -> `من هنا إلى#المتابعة >`.
 - Keep leading and trailing spaces.
 - `/` in BardLyrics separates two sung lines: keep it.
+
+## Decided after wave 1
+Kids (Beans' lost ones)=الصغار, their folks=أهلهم, hold the button=الضغط المستمر, artstyle=أسلوب (Brush Style=نمط), max hits=الحد الأقصى للضربات, extracting colors=استخلاص الألوان,
+bard=منشد, grow brushes=زراعة الفرش, timelapse=التسجيل السريع, gender options=المذكر/المؤنث/المحايد, "Hey!"=أهلًا! or اسمع/اسمعي by tone, Um/Uh=إممم, Yeah=نعم/أجل (UI: نعم), Heh=هه, name ???=؟؟؟.
+Quality bar: read `text/ar_01.json` (Basil, Beans) and `text/ar_12.json` (Grits, Guac) as examples of the wanted voice and of how rarely `{g:}` is needed when the wording is chosen well.

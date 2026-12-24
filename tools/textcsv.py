@@ -38,6 +38,22 @@ def english(rows):
     return out
 
 
+def expand_gender(text):
+    """The game cuts a {g:masc,fem,neutral} option at its first space (seen in game: "حامل فرشاة" -> "حامل"), so a line
+    with such an option becomes three whole versions, masc$fem$neutral, like the official French and Italian."""
+    if not any(" " in m[2] for m in GENDER.finditer(text)):
+        return text
+    assert "$" not in text, text
+    out = []
+    for i in range(3):
+        def pick(m):
+            options = m[2].split(",")
+            assert len(options) == 3, text
+            return options[i]
+        out.append(GENDER.sub(pick, text))
+    return "$".join(out)
+
+
 def shape_text(text):
     """logical Arabic with markup -> same text with presentation forms"""
     if not ARABIC.search(text):
@@ -79,6 +95,6 @@ def apply(data, arabic):
     unknown = set(arabic) - set(en)
     assert not unknown, f"ids not in the game: {sorted(unknown)[:5]}"
     for k, v in arabic.items():
-        en[k][ENGLISH] = shape_text(v)
+        en[k][ENGLISH] = shape_text(expand_gender(v))
     # the header must stay "English": the game looks it up by that name and hangs at boot without it
     return dump(rows)

@@ -1,0 +1,46 @@
+{
+ "mod": "iTzFaisal-Arabic",
+ "title_id": "0100DEC01622A000",
+ "game_version": "1.0.4",
+ "build_id": "5D58CE70122F7024CA79114E036239B3A020CF34",
+ "ips": {
+  "file": "5D58CE70122F7024CA79114E036239B3A020CF34.ips",
+  "sha256": "88a0dee8007268190d5efe5591a970cabda2f6dfa63ecf2a560d4571dce4de43"
+ },
+ "files": [
+  {
+   "path": "data/text.csv",
+   "source": "3fc2f9baf8d953d9a059b77c2e202e55cac4cfd509173902b2a2e33e2118d74c",
+   "sha256": "8f48a959fba4fc41c9a93b13a8ce162d90feb1a4f6550ab6f6eb42c173be0ca9",
+   "segments": [
+    [
+     0,
+     5639437,
+     "data/text.csv.0.bsdiff"
+    ]
+   ]
+  },
+  {
+   "path": "game.win",
+   "source": "4a62b4ff39d035fa7234cfb013d3fd9077b446c2ac2ebcbef41dd36b81707b94",
+   "sha256": "e1d41e471adecc77b4593c2e3bed7d7477f5e1701f9dfaa5179e4224b44dcf36",
+   "segments": [
+    [
+     0,
+     46796032,
+     "game.win.0.bsdiff"
+    ],
+    [
+     46796032,
+     121466560,
+     "game.win.1.bsdiff"
+    ],
+    [
+     121466560,
+     441273068,
+     "game.win.2.bsdiff"
+    ]
+   ]
+  }
+ ]
+}

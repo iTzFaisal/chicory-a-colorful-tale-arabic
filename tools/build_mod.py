@@ -65,9 +65,13 @@ def utmt(*args):
 
 def build_win():
     import build_fonts
+    import build_logo
     win, out = ROM / "game.win", DIST / "romfs/game.win"
     if not (WORK / "fonts/ftDialog.json").exists():
         utmt(win, "-s", HERE / "utmt/exportfonts.csx")
+    if not (WORK / "logo/in/sprLogo_0.png").exists():
+        utmt(win, "-s", HERE / "utmt/exportlogo.csx")
+    build_logo.build()
     build_fonts.build()
     out.parent.mkdir(parents=True, exist_ok=True)
     log = utmt(win, "-s", HERE / "utmt/inject.csx", "-o", out, "-f")

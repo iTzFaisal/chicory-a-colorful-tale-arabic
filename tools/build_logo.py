@@ -1,7 +1,7 @@
 """Arabic title logo: the brush paints "هندباء" from right to left.
 
 work/logo/in/<sprite>_<frame>.png (tools/utmt/exportlogo.csx, full 700x394 frames) -> work/logo/out/ (same names), put back
-into the same atlas slots by tools/utmt/inject.csx. The frames are mirrored, the Latin letters are removed and
+by tools/utmt/inject.csx: the big frames into their own atlas slots (same size), sprLogo_2 onto the Arabic font page. The frames are mirrored, the Latin letters are removed and
 hollow Arabic letters drawn in their place; sprLogo_2 ("A COLORFUL TALE") becomes "حكاية ملونة".
 
   uv run tools/build_logo.py [--sheet work/logo.png]
@@ -100,7 +100,7 @@ def logo(name, frame, glyphs, width):
     rest = remove_latin(a, frame)[:, ::-1]
     full, pop = STEP.get(frame, (6, 0))
     scales = [1] * full + [pop] * (full < 6) + [0] * 6
-    m = layer(glyphs, width, (W - 352, 227), .09, scales[:6])
+    m = layer(glyphs, width, (W - 344, 227), .09, scales[:6])
     outer, inner = fat(m, 9.5), fat(m, 1.2)
     clear = down(fat(m, 14)) > 60                           # keep the small leaves off the letters
     lab, n = ndimage.label(rest > 40, np.ones((3, 3)))
@@ -117,14 +117,14 @@ def logo(name, frame, glyphs, width):
 def subtitle(frame, glyphs, width, n):
     k = min(n, [0, 2, 4, 6, 8, 10, n, n, n, n][frame])
     pop = .5 if k < n else 0
-    m = layer(glyphs, width, (W - 398, 350), .1, ([1] * k + [pop] + [0] * n)[:n])
+    m = layer(glyphs, width, (W - 372, 361), .1, ([1] * k + [pop] + [0] * n)[:n])
     return down(fat(m, .6))
 
 
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     big, bw = glyph_masks("هندباء", 113, 800)
-    sub, sw = glyph_masks("حكاية ملونة", 58, 800)
+    sub, sw = glyph_masks("حكاية ملونة", 52, 800)
     for p in sorted(IN.glob("*.png")):
         name, frame = p.stem.rsplit("_", 1)
         a = subtitle(int(frame), sub, sw, len(sub)) if name == "sprLogo_2" else logo(name, int(frame), big, bw)

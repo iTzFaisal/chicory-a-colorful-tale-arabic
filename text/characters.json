@@ -1,0 +1,1443 @@
+{
+ "Dog": {
+  "en": "{name} (player)",
+  "ar": "{name}",
+  "gender": "nb",
+  "who": "Hero, dog, ex-janitor. Eager, nervous, stutters. objDog = player's choice buttons, also popup line 2",
+  "ar_gender": "m",
+  "player_gendered": true
+ },
+ "objDog": {
+  "en": "{name} (player)",
+  "ar": "{name}",
+  "gender": "nb",
+  "who": "Hero, dog, ex-janitor. Eager, nervous, stutters. objDog = player's choice buttons, also popup line 2",
+  "ar_gender": "m",
+  "player_gendered": true,
+  "same_as": "Dog"
+ },
+ "Intro": {
+  "en": "{name} as narrator",
+  "ar": "{name}",
+  "gender": "nb",
+  "who": "Hero narrating the opening; gushing fan of Chicory",
+  "ar_gender": "m",
+  "player_gendered": true
+ },
+ "Chicory": {
+  "en": "Chicory",
+  "ar": "هندباء",
+  "gender": "f",
+  "who": "Hare, wielder who quits. Dry, tired, honest; warms into a playful friend"
+ },
+ "objChicory": {
+  "en": "Chicory",
+  "ar": "هندباء",
+  "gender": "f",
+  "who": "Hare, wielder who quits. Dry, tired, honest; warms into a playful friend",
+  "same_as": "Chicory"
+ },
+ "Chicory_partner": {
+  "en": "Chicory",
+  "ar": "هندباء",
+  "gender": "f",
+  "who": "Hare, wielder who quits. Dry, tired, honest; warms into a playful friend",
+  "same_as": "Chicory"
+ },
+ "chicory_areaprogress": {
+  "en": "Chicory",
+  "ar": "هندباء",
+  "gender": "f",
+  "who": "Hare, wielder who quits. Dry, tired, honest; warms into a playful friend",
+  "same_as": "Chicory"
+ },
+ "chicory_firsttrial": {
+  "en": "Chicory",
+  "ar": "هندباء",
+  "gender": "f",
+  "who": "Hare, wielder who quits. Dry, tired, honest; warms into a playful friend",
+  "same_as": "Chicory"
+ },
+ "Boss3": {
+  "en": "Shadow Chicory",
+  "ar": "هندباء",
+  "gender": "f",
+  "who": "Corruption posing as Chicory in Gulp Swamp; cold, cruel insults to the hero"
+ },
+ "Boss4": {
+  "en": "Shadow {name}",
+  "ar": "{name}",
+  "gender": "nb",
+  "who": "Hero's dark reflection; calm, mocking self-doubt. Speaks to the hero",
+  "ar_gender": "m",
+  "player_gendered": true
+ },
+ "BossSteal": {
+  "en": "The Brush (shadow of {name})",
+  "ar": "الفرشاة",
+  "gender": "nb",
+  "who": "Hero's shadow before the finale; quiet, merciless. Speaks to the hero",
+  "ar_gender": "m",
+  "player_gendered": true
+ },
+ "Boss6": {
+  "en": "Shadow Blackberry",
+  "ar": "توت",
+  "gender": "f",
+  "who": "Blackberry's guilt speaking about Chicory (she); bitter, then breaking down"
+ },
+ "Boss2": {
+  "en": "Content warning (boss 2)",
+  "ar": "تنبيه",
+  "gender": "thing",
+  "who": "System text, neutral"
+ },
+ "objBoss2": {
+  "en": "Content warning (boss 2)",
+  "ar": "تنبيه",
+  "gender": "thing",
+  "who": "System text, neutral",
+  "same_as": "Boss2"
+ },
+ "Blackberry": {
+  "en": "Blackberry",
+  "ar": "توت",
+  "gender": "f",
+  "who": "Deer, former wielder, Chicory's teacher. Stern, proud, clipped; hides regret"
+ },
+ "objBlackberry": {
+  "en": "Blackberry",
+  "ar": "توت",
+  "gender": "f",
+  "who": "Deer, former wielder, Chicory's teacher. Stern, proud, clipped; hides regret",
+  "same_as": "Blackberry"
+ },
+ "blackberry": {
+  "en": "Blackberry",
+  "ar": "توت",
+  "gender": "f",
+  "who": "Deer, former wielder, Chicory's teacher. Stern, proud, clipped; hides regret",
+  "same_as": "Blackberry"
+ },
+ "Mom": {
+  "en": "Mom",
+  "ar": "ماما",
+  "gender": "f",
+  "who": "Dog, hero's mother. Warm, fussy, says sweetie. mom_hint = phone hints"
+ },
+ "objMom": {
+  "en": "Mom",
+  "ar": "ماما",
+  "gender": "f",
+  "who": "Dog, hero's mother. Warm, fussy, says sweetie. mom_hint = phone hints",
+  "same_as": "Mom"
+ },
+ "mom_hint": {
+  "en": "Mom",
+  "ar": "ماما",
+  "gender": "f",
+  "who": "Dog, hero's mother. Warm, fussy, says sweetie. mom_hint = phone hints",
+  "same_as": "Mom"
+ },
+ "mom_peptalk": {
+  "en": "Mom",
+  "ar": "ماما",
+  "gender": "f",
+  "who": "Dog, hero's mother. Warm, fussy, says sweetie. mom_hint = phone hints",
+  "same_as": "Mom"
+ },
+ "Dad": {
+  "en": "Dad",
+  "ar": "بابا",
+  "gender": "m",
+  "who": "Raccoon, holey shop owner. Loud dad jokes, slangy, \"kiddo\", KYAhahaha laugh"
+ },
+ "objDad": {
+  "en": "Dad",
+  "ar": "بابا",
+  "gender": "m",
+  "who": "Raccoon, holey shop owner. Loud dad jokes, slangy, \"kiddo\", KYAhahaha laugh",
+  "same_as": "Dad"
+ },
+ "Clementine": {
+  "en": "Clementine",
+  "ar": "كلمنتينا",
+  "gender": "f",
+  "who": "Dog, hero's YOUNGER sister, art student. Relaxed, slangy, loving"
+ },
+ "objClementine": {
+  "en": "Clementine",
+  "ar": "كلمنتينا",
+  "gender": "f",
+  "who": "Dog, hero's YOUNGER sister, art student. Relaxed, slangy, loving",
+  "same_as": "Clementine"
+ },
+ "Quinoa": {
+  "en": "Quinoa",
+  "ar": "كينوا",
+  "gender": "f",
+  "who": "Kagu, Art Academy professor. Elegant, encouraging, academic critique"
+ },
+ "objQuinoa": {
+  "en": "Quinoa",
+  "ar": "كينوا",
+  "gender": "f",
+  "who": "Kagu, Art Academy professor. Elegant, encouraging, academic critique",
+  "same_as": "Quinoa"
+ },
+ "Raddish": {
+  "en": "Radish",
+  "ar": "فجلة",
+  "gender": "f",
+  "who": "Wolverine, art student, Clementine's friend. Sarcastic, bitter; later humble. Beetroot's daughter"
+ },
+ "objRaddish": {
+  "en": "Radish",
+  "ar": "فجلة",
+  "gender": "f",
+  "who": "Wolverine, art student, Clementine's friend. Sarcastic, bitter; later humble. Beetroot's daughter",
+  "same_as": "Raddish"
+ },
+ "Riverlady": {
+  "en": "Beetroot",
+  "ar": "شمندر",
+  "gender": "f",
+  "who": "Wolverine, Radish's mother, gift tracker. Chatty, cheerful, folksy"
+ },
+ "Beans": {
+  "en": "Beans",
+  "ar": "فولة",
+  "gender": "f",
+  "who": "Cat, daycare owner, Pepper's partner. Gruff, slangy, big-hearted, messy"
+ },
+ "Pepper": {
+  "en": "Pepper",
+  "ar": "فلفل",
+  "gender": "f",
+  "who": "Skunk mother. Anxious, tidy, earnest; falls for Beans"
+ },
+ "objPepper": {
+  "en": "Pepper",
+  "ar": "فلفل",
+  "gender": "f",
+  "who": "Skunk mother. Anxious, tidy, earnest; falls for Beans",
+  "same_as": "Pepper"
+ },
+ "Pickle": {
+  "en": "Pickle",
+  "ar": "مخلل",
+  "gender": "nb",
+  "who": "Fennec fox. All-lowercase chat-speak, lonely, deadpan jokes. Pen pal of Onion",
+  "ar_gender": "m"
+ },
+ "objPickle": {
+  "en": "Pickle",
+  "ar": "مخلل",
+  "gender": "nb",
+  "who": "Fennec fox. All-lowercase chat-speak, lonely, deadpan jokes. Pen pal of Onion",
+  "ar_gender": "m",
+  "same_as": "Pickle"
+ },
+ "Marzipan": {
+  "en": "Marzipan",
+  "ar": "مرزبان",
+  "gender": "f",
+  "who": "Red panda, Master Gallery owner. Excitable art historian, long explanations"
+ },
+ "objMarzipan": {
+  "en": "Marzipan",
+  "ar": "مرزبان",
+  "gender": "f",
+  "who": "Red panda, Master Gallery owner. Excitable art historian, long explanations",
+  "same_as": "Marzipan"
+ },
+ "Peppermint": {
+  "en": "Peppermint",
+  "ar": "نعناعة",
+  "gender": "f",
+  "who": "Titmouse bird, hero's number one fan. Squealing, stammering, superlatives"
+ },
+ "objPeppermint": {
+  "en": "Peppermint",
+  "ar": "نعناعة",
+  "gender": "f",
+  "who": "Titmouse bird, hero's number one fan. Squealing, stammering, superlatives",
+  "same_as": "Peppermint"
+ },
+ "Cardamom": {
+  "en": "Cardamom",
+  "ar": "هيل",
+  "gender": "m",
+  "who": "Old lion, wielder before Blackberry. Slow, gentle, sleepy, \"Ha ha\""
+ },
+ "objCardamom": {
+  "en": "Cardamom",
+  "ar": "هيل",
+  "gender": "m",
+  "who": "Old lion, wielder before Blackberry. Slow, gentle, sleepy, \"Ha ha\"",
+  "same_as": "Cardamom"
+ },
+ "Pumpernickel": {
+  "en": "Pumpernickel",
+  "ar": "بومبرنيكل",
+  "gender": "m",
+  "who": "Beaver, art snob. Posh, condescending, \"Hmm?\"; softens later"
+ },
+ "objPumpernickel": {
+  "en": "Pumpernickel",
+  "ar": "بومبرنيكل",
+  "gender": "m",
+  "who": "Beaver, art snob. Posh, condescending, \"Hmm?\"; softens later",
+  "same_as": "Pumpernickel"
+ },
+ "Lemon": {
+  "en": "Lemon",
+  "ar": "ليمونة",
+  "gender": "f",
+  "who": "Lizard. Extremely anxious, stutters, trails off, very kind"
+ },
+ "Macaroon": {
+  "en": "Macaroon",
+  "ar": "ماكارون",
+  "gender": "m",
+  "who": "Squirrel, shouting tough guy, \"OY!\", secretly shy and sincere"
+ },
+ "Brusselsprout": {
+  "en": "Brussel Sprout",
+  "ar": "كرنب",
+  "gender": "m",
+  "who": "Kiwi bird, art student. Awkward, hesitant, \"Um\", gamer"
+ },
+ "objBrusselsprout": {
+  "en": "Brussel Sprout",
+  "ar": "كرنب",
+  "gender": "m",
+  "who": "Kiwi bird, art student. Awkward, hesitant, \"Um\", gamer",
+  "same_as": "Brusselsprout"
+ },
+ "Curry": {
+  "en": "Curry",
+  "ar": "كاري",
+  "gender": "m",
+  "who": "Dog, Sweet Shop owner, mock-mysterious. Also speaks as director Greg (male)"
+ },
+ "objCurry": {
+  "en": "Curry",
+  "ar": "كاري",
+  "gender": "m",
+  "who": "Dog, Sweet Shop owner, mock-mysterious. Also speaks as director Greg (male)",
+  "same_as": "Curry"
+ },
+ "Cola": {
+  "en": "Cola",
+  "ar": "كولا",
+  "gender": "f",
+  "who": "Runs Luncheon cafe, hero's ex-boss. Friendly, upbeat, \"mate\""
+ },
+ "objCola": {
+  "en": "Cola",
+  "ar": "كولا",
+  "gender": "f",
+  "who": "Runs Luncheon cafe, hero's ex-boss. Friendly, upbeat, \"mate\"",
+  "same_as": "Cola"
+ },
+ "Pea": {
+  "en": "Pea",
+  "ar": "بازلاء",
+  "gender": "f",
+  "who": "Goat, Ginger's housemate. Brash, blunt, always shouting"
+ },
+ "Pancake": {
+  "en": "Pancake",
+  "ar": "بانكيك",
+  "gender": "f",
+  "who": "Dog, bug watcher, gentle, anxious. Also speaks as developer Alexis (female)"
+ },
+ "objPancake": {
+  "en": "Pancake",
+  "ar": "بانكيك",
+  "gender": "f",
+  "who": "Dog, bug watcher, gentle, anxious. Also speaks as developer Alexis (female)",
+  "same_as": "Pancake"
+ },
+ "Pistachio": {
+  "en": "Pistachio",
+  "ar": "فستق",
+  "gender": "m",
+  "who": "Turtle, wandering visitor who sews. Easygoing, polite"
+ },
+ "objPistachio": {
+  "en": "Pistachio",
+  "ar": "فستق",
+  "gender": "m",
+  "who": "Turtle, wandering visitor who sews. Easygoing, polite",
+  "same_as": "Pistachio"
+ },
+ "Raisin": {
+  "en": "Raisin",
+  "ar": "زبيب",
+  "gender": "nb",
+  "who": "Opossum, art student. Dreamy, spacey, sincere",
+  "ar_gender": "m"
+ },
+ "objRaisin": {
+  "en": "Raisin",
+  "ar": "زبيب",
+  "gender": "nb",
+  "who": "Opossum, art student. Dreamy, spacey, sincere",
+  "ar_gender": "m",
+  "same_as": "Raisin"
+ },
+ "Lostmouse": {
+  "en": "Turnip",
+  "ar": "لفت",
+  "gender": "m",
+  "who": "Little mouse, youngest child, always lost. All-lowercase, timid, sweet"
+ },
+ "objLostmouse": {
+  "en": "Turnip",
+  "ar": "لفت",
+  "gender": "m",
+  "who": "Little mouse, youngest child, always lost. All-lowercase, timid, sweet",
+  "same_as": "Lostmouse"
+ },
+ "Caveblocker": {
+  "en": "Turnip",
+  "ar": "لفت",
+  "gender": "m",
+  "who": "Little mouse, youngest child, always lost. All-lowercase, timid, sweet",
+  "same_as": "Lostmouse"
+ },
+ "Shroom": {
+  "en": "Shroom",
+  "ar": "مشروم",
+  "gender": "nb",
+  "who": "Shrew in the swamp, plant collector. Folksy \"ya\". Also developer Madeline (female)",
+  "ar_gender": "m"
+ },
+ "objShroom": {
+  "en": "Shroom",
+  "ar": "مشروم",
+  "gender": "nb",
+  "who": "Shrew in the swamp, plant collector. Folksy \"ya\". Also developer Madeline (female)",
+  "ar_gender": "m",
+  "same_as": "Shroom"
+ },
+ "Basil": {
+  "en": "Basil",
+  "ar": "ريحان",
+  "gender": "m",
+  "who": "Old hyena, gardener. Courteous, plant puns, \"Hah heh\""
+ },
+ "objBasil": {
+  "en": "Basil",
+  "ar": "ريحان",
+  "gender": "m",
+  "who": "Old hyena, gardener. Courteous, plant puns, \"Hah heh\"",
+  "same_as": "Basil"
+ },
+ "Ginger": {
+  "en": "Ginger",
+  "ar": "زنجبيل",
+  "gender": "f",
+  "who": "Pea's housemate. Polite, careful, loves detail"
+ },
+ "objGinger": {
+  "en": "Ginger",
+  "ar": "زنجبيل",
+  "gender": "f",
+  "who": "Pea's housemate. Polite, careful, loves detail",
+  "same_as": "Ginger"
+ },
+ "Postman": {
+  "en": "Artichoke",
+  "ar": "خرشوف",
+  "gender": "m",
+  "who": "Boar, post office boss. Bombastic, bossy, speeches about mail"
+ },
+ "objPostman": {
+  "en": "Artichoke",
+  "ar": "خرشوف",
+  "gender": "m",
+  "who": "Boar, post office boss. Bombastic, bossy, speeches about mail",
+  "same_as": "Postman"
+ },
+ "Gardener": {
+  "en": "Hummus",
+  "ar": "حمص",
+  "gender": "m",
+  "who": "Koala grieving his friend Parsley. Soft, halting, sad"
+ },
+ "Egg": {
+  "en": "Egg",
+  "ar": "بيضة",
+  "gender": "f",
+  "who": "Flying squirrel, hiker. Cheerful, breezy. Also speaks as developer Em (female)"
+ },
+ "objEgg": {
+  "en": "Egg",
+  "ar": "بيضة",
+  "gender": "f",
+  "who": "Flying squirrel, hiker. Cheerful, breezy. Also speaks as developer Em (female)",
+  "same_as": "Egg"
+ },
+ "Gelato": {
+  "en": "Gelato",
+  "ar": "جيلاتو",
+  "gender": "m",
+  "who": "Old shoebill, photographer, Basil's friend. Nostalgic, formal"
+ },
+ "objGelato": {
+  "en": "Gelato",
+  "ar": "جيلاتو",
+  "gender": "m",
+  "who": "Old shoebill, photographer, Basil's friend. Nostalgic, formal",
+  "same_as": "Gelato"
+ },
+ "Adult": {
+  "en": "An Adult",
+  "ar": "شخص بالغ",
+  "gender": "m",
+  "who": "Children in one trench coat. Lowercase; slips from \"we\" to \"I\": keep it"
+ },
+ "objAdult": {
+  "en": "An Adult",
+  "ar": "شخص بالغ",
+  "gender": "m",
+  "who": "Children in one trench coat. Lowercase; slips from \"we\" to \"I\": keep it",
+  "same_as": "Adult"
+ },
+ "Rooftopguy": {
+  "en": "Avocado",
+  "ar": "أفوكادو",
+  "gender": "m",
+  "who": "Snake, desperate to throw a party. Hyper, naive"
+ },
+ "Translatormeet": {
+  "en": "Prunus",
+  "ar": "برونوس",
+  "gender": "m",
+  "who": "Bug ambassador and interpreter. Eager, polite, lives on hero's head"
+ },
+ "translator": {
+  "en": "Prunus",
+  "ar": "برونوس",
+  "gender": "m",
+  "who": "Bug ambassador and interpreter. Eager, polite, lives on hero's head",
+  "same_as": "Translatormeet"
+ },
+ "prunus": {
+  "en": "Prunus",
+  "ar": "برونوس",
+  "gender": "m",
+  "who": "Bug ambassador and interpreter. Eager, polite, lives on hero's head",
+  "same_as": "Translatormeet"
+ },
+ "Queen": {
+  "en": "Queen Drosera",
+  "ar": "الملكة دروسيرا",
+  "gender": "f",
+  "who": "Giant ancient bug queen. Royal We, gushing, calls hero cute"
+ },
+ "objQueen": {
+  "en": "Queen Drosera",
+  "ar": "الملكة دروسيرا",
+  "gender": "f",
+  "who": "Giant ancient bug queen. Royal We, gushing, calls hero cute",
+  "same_as": "Queen"
+ },
+ "Quince": {
+  "en": "Quince",
+  "ar": "سفرجلة",
+  "gender": "f",
+  "who": "Bat, resort concierge. Prim, formal; guilty of the missing furniture"
+ },
+ "objQuince": {
+  "en": "Quince",
+  "ar": "سفرجلة",
+  "gender": "f",
+  "who": "Bat, resort concierge. Prim, formal; guilty of the missing furniture",
+  "same_as": "Quince"
+ },
+ "Clothingswapper": {
+  "en": "Salt",
+  "ar": "ملح",
+  "gender": "m",
+  "who": "Iguana, Clothing Swap owner. Shouting salesman. \"start\" = list of new areas"
+ },
+ "objClothingswapper": {
+  "en": "Salt",
+  "ar": "ملح",
+  "gender": "m",
+  "who": "Iguana, Clothing Swap owner. Shouting salesman. \"start\" = list of new areas",
+  "same_as": "Clothingswapper"
+ },
+ "start": {
+  "en": "Salt",
+  "ar": "ملح",
+  "gender": "m",
+  "who": "Iguana, Clothing Swap owner. Shouting salesman. \"start\" = list of new areas",
+  "same_as": "Clothingswapper"
+ },
+ "Caramel": {
+  "en": "Caramel",
+  "ar": "كراميل",
+  "gender": "m",
+  "who": "Pine marten, runner for Salt. Out of breath, laconic"
+ },
+ "Stevia": {
+  "en": "Stevia",
+  "ar": "ستيفيا",
+  "gender": "m",
+  "who": "Honey badger, would-be punk. Fake-tough slang, actually kind"
+ },
+ "Butterscotch": {
+  "en": "Butterscotch",
+  "ar": "بترسكوتش",
+  "gender": "f",
+  "who": "Naked mole rat, resort owner. Hysterical, melodramatic shouting"
+ },
+ "objButterscotch": {
+  "en": "Butterscotch",
+  "ar": "بترسكوتش",
+  "gender": "f",
+  "who": "Naked mole rat, resort owner. Hysterical, melodramatic shouting",
+  "same_as": "Butterscotch"
+ },
+ "Onion": {
+  "en": "Onion",
+  "ar": "بصل",
+  "gender": "m",
+  "who": "Bird DJ, Pickle's pen pal. Chill, \"dawg\", scat singing"
+ },
+ "Cheese": {
+  "en": "Dr. Cheese",
+  "ar": "د. جبنة",
+  "gender": "f",
+  "who": "Numbat, colour scientist. Booming mad-scientist enthusiasm"
+ },
+ "objCheese": {
+  "en": "Dr. Cheese",
+  "ar": "د. جبنة",
+  "gender": "f",
+  "who": "Numbat, colour scientist. Booming mad-scientist enthusiasm",
+  "same_as": "Cheese"
+ },
+ "Cashew": {
+  "en": "Cashew",
+  "ar": "كاجو",
+  "gender": "m",
+  "who": "Indri, Dr. Cheese's assistant. Bookish, admiring"
+ },
+ "Bard": {
+  "en": "Kiwi",
+  "ar": "كيوي",
+  "gender": "nb",
+  "who": "Bard bird from Wandersong. Boundless cheer, sings. Keep gender-light",
+  "ar_gender": "m"
+ },
+ "objBard": {
+  "en": "Kiwi",
+  "ar": "كيوي",
+  "gender": "nb",
+  "who": "Bard bird from Wandersong. Boundless cheer, sings. Keep gender-light",
+  "ar_gender": "m",
+  "same_as": "Bard"
+ },
+ "BardLyrics": {
+  "en": "Kiwi's song lyrics",
+  "ar": "كيوي",
+  "gender": "nb",
+  "who": "Sung lines, syllable counted, {hold} between syllables",
+  "ar_gender": "m"
+ },
+ "Plantgirl": {
+  "en": "Croquette",
+  "ar": "كروكيت",
+  "gender": "f",
+  "who": "Pangolin, Plant Exchange manager. Earnest, workaholic"
+ },
+ "Karkalla": {
+  "en": "Karkalla",
+  "ar": "كركلا",
+  "gender": "f",
+  "who": "Tasmanian tiger, art student. Sensual about art, \"Ohh yeah\""
+ },
+ "Pizzaguy": {
+  "en": "Bigoli",
+  "ar": "بيغولي",
+  "gender": "m",
+  "who": "Dog, slice shop owner. Nervous, theatrical Italian, \"Mamma mia\""
+ },
+ "objPizzaguy": {
+  "en": "Bigoli",
+  "ar": "بيغولي",
+  "gender": "m",
+  "who": "Dog, slice shop owner. Nervous, theatrical Italian, \"Mamma mia\"",
+  "same_as": "Pizzaguy"
+ },
+ "Cantaloupe": {
+  "en": "Cantaloupe",
+  "ar": "شمامة",
+  "gender": "f",
+  "who": "Pig. Mellow, vibing, loves eating colour"
+ },
+ "Oats": {
+  "en": "Oats",
+  "ar": "شوفان",
+  "gender": "m",
+  "who": "Sheep, fashion guru. Cool, poetic, mystical about outfits"
+ },
+ "objOats": {
+  "en": "Oats",
+  "ar": "شوفان",
+  "gender": "m",
+  "who": "Sheep, fashion guru. Cool, poetic, mystical about outfits",
+  "same_as": "Oats"
+ },
+ "Papaya": {
+  "en": "Pomelo",
+  "ar": "بوملي",
+  "gender": "f",
+  "who": "Coati, collector in Teatime Meadows. Dramatic, romantic, greedy for trash"
+ },
+ "Zucchini": {
+  "en": "Zucchini",
+  "ar": "كوسا",
+  "gender": "nb",
+  "who": "Bird, writer. Irritable, easily startled, intense",
+  "ar_gender": "f"
+ },
+ "objBiscuitsnGravy": {
+  "en": "Biscuit",
+  "ar": "بسكوتة",
+  "gender": "f",
+  "who": "Biscuit's name label and prompts, often \"we\" with Gravy"
+ },
+ "BiscuitsnGravy": {
+  "en": "Biscuit & Gravy",
+  "ar": "بسكوتة ومرق",
+  "gender": "group",
+  "who": "Sibling treasure hunters; Biscuit leads, mostly \"we\""
+ },
+ "Gravy": {
+  "en": "Gravy",
+  "ar": "مرق",
+  "gender": "m",
+  "who": "Red panda, Biscuit's brother. Echoes his sister"
+ },
+ "Holeyboy": {
+  "en": "Tapioca",
+  "ar": "تابيوكا",
+  "gender": "nb",
+  "who": "Aardwolf, holey shop clerk. Weary service worker, dramatic, in denial",
+  "ar_gender": "m"
+ },
+ "objHoleyboy": {
+  "en": "Tapioca",
+  "ar": "تابيوكا",
+  "gender": "nb",
+  "who": "Aardwolf, holey shop clerk. Weary service worker, dramatic, in denial",
+  "ar_gender": "m",
+  "same_as": "Holeyboy"
+ },
+ "Slushie": {
+  "en": "Slushie",
+  "ar": "سلاش",
+  "gender": "f",
+  "who": "Gazelle on the beach, comically obsessed with Fizz"
+ },
+ "objSlushie": {
+  "en": "Slushie",
+  "ar": "سلاش",
+  "gender": "f",
+  "who": "Gazelle on the beach, comically obsessed with Fizz",
+  "same_as": "Slushie"
+ },
+ "Couscous": {
+  "en": "Couscous",
+  "ar": "كسكسي",
+  "gender": "m",
+  "who": "Gray fox, Jaffle's husband. Chronic worrier"
+ },
+ "Jaffle": {
+  "en": "Jaffle",
+  "ar": "توست",
+  "gender": "nb",
+  "who": "Bilby, partner of Couscous. Calm, practical",
+  "ar_gender": "f"
+ },
+ "Potato": {
+  "en": "Potato",
+  "ar": "بطاطا",
+  "gender": "m",
+  "who": "Otter craftsman, makes brush styles. Hearty; secret figure skater"
+ },
+ "objPotato": {
+  "en": "Potato",
+  "ar": "بطاطا",
+  "gender": "m",
+  "who": "Otter craftsman, makes brush styles. Hearty; secret figure skater",
+  "same_as": "Potato"
+ },
+ "Chili": {
+  "en": "Chili",
+  "ar": "شطة",
+  "gender": "m",
+  "who": "Lizard who loves to steal. Gleeful, childish"
+ },
+ "Momo": {
+  "en": "Momo",
+  "ar": "مومو",
+  "gender": "nb",
+  "who": "Snow leopard, recluse barber. Gruff, blunt, vulnerable",
+  "ar_gender": "f"
+ },
+ "objMomo": {
+  "en": "Momo",
+  "ar": "مومو",
+  "gender": "nb",
+  "who": "Snow leopard, recluse barber. Gruff, blunt, vulnerable",
+  "ar_gender": "f",
+  "same_as": "Momo"
+ },
+ "Momodoor": {
+  "en": "Momo",
+  "ar": "مومو",
+  "gender": "nb",
+  "who": "Snow leopard, recluse barber. Gruff, blunt, vulnerable",
+  "ar_gender": "f",
+  "same_as": "Momo"
+ },
+ "Barber": {
+  "en": "Mochi",
+  "ar": "موتشي",
+  "gender": "nb",
+  "who": "Highland cow, barber. Folksy, misses Momo",
+  "ar_gender": "f"
+ },
+ "objBarber": {
+  "en": "Mochi",
+  "ar": "موتشي",
+  "gender": "nb",
+  "who": "Highland cow, barber. Folksy, misses Momo",
+  "ar_gender": "f",
+  "same_as": "Barber"
+ },
+ "Taiyaki": {
+  "en": "Taiyaki",
+  "ar": "تاياكي",
+  "gender": "m",
+  "who": "Red fox, game streamer. Shy off camera, \"Uhh\""
+ },
+ "objTaiyaki": {
+  "en": "Taiyaki",
+  "ar": "تاياكي",
+  "gender": "m",
+  "who": "Red fox, game streamer. Shy off camera, \"Uhh\"",
+  "same_as": "Taiyaki"
+ },
+ "Yuzu": {
+  "en": "Omelette",
+  "ar": "أومليت",
+  "gender": "m",
+  "who": "Horse debating Coffee; smug about \"capitalism\""
+ },
+ "Coffee": {
+  "en": "Coffee",
+  "ar": "قهوة",
+  "gender": "nb",
+  "who": "Crow debating Omelette. Terse, deadpan, anti-money",
+  "ar_gender": "m"
+ },
+ "Rice": {
+  "en": "Rice",
+  "ar": "أرز",
+  "gender": "f",
+  "who": "Dog on holiday, works in finance. City snob, \"fab\""
+ },
+ "Trashfinder": {
+  "en": "Spinach",
+  "ar": "سبانخ",
+  "gender": "m",
+  "who": "Cormorant, litter counter. Earnest environmentalist"
+ },
+ "FrogDetective": {
+  "en": "Frog Detective",
+  "ar": "المحقق ضفدع",
+  "gender": "m",
+  "who": "Guest from his own game, on vacation. Chipper, literal, sensible"
+ },
+ "Plum": {
+  "en": "Plum",
+  "ar": "برقوق",
+  "gender": "m",
+  "who": "Rhinoceros, transit clerk. Slow bureaucratic monotone, formal"
+ },
+ "objPlum": {
+  "en": "Plum",
+  "ar": "برقوق",
+  "gender": "m",
+  "who": "Rhinoceros, transit clerk. Slow bureaucratic monotone, formal",
+  "same_as": "Plum"
+ },
+ "Garlic": {
+  "en": "Garlic",
+  "ar": "ثوم",
+  "gender": "m",
+  "who": "Lizard, mad hat maker. Grandiose, sleep-deprived"
+ },
+ "objGarlic": {
+  "en": "Garlic",
+  "ar": "ثوم",
+  "gender": "m",
+  "who": "Lizard, mad hat maker. Grandiose, sleep-deprived",
+  "same_as": "Garlic"
+ },
+ "Broccoli": {
+  "en": "Broccoli",
+  "ar": "بروكلي",
+  "gender": "f",
+  "who": "Zebra, art historian at the academy. Composed, scholarly"
+ },
+ "Fennel": {
+  "en": "Fennel",
+  "ar": "شومر",
+  "gender": "m",
+  "who": "Badger who needs a mural to live. Overdramatic"
+ },
+ "objFennel": {
+  "en": "Fennel",
+  "ar": "شومر",
+  "gender": "m",
+  "who": "Badger who needs a mural to live. Overdramatic",
+  "same_as": "Fennel"
+ },
+ "Grits": {
+  "en": "Grits",
+  "ar": "جريش",
+  "gender": "m",
+  "who": "Mouse, Turnip's tough big brother. Slangy, protective"
+ },
+ "objGrits": {
+  "en": "Grits",
+  "ar": "جريش",
+  "gender": "m",
+  "who": "Mouse, Turnip's tough big brother. Slangy, protective",
+  "same_as": "Grits"
+ },
+ "Tamarind": {
+  "en": "Tamarind",
+  "ar": "تمر هندي",
+  "gender": "f",
+  "who": "Bearded vulture, transit flier. Easygoing, sturdy"
+ },
+ "Oyster": {
+  "en": "Oyster",
+  "ar": "محارة",
+  "gender": "f",
+  "who": "Otter building a sandcastle after a rejection. Subdued"
+ },
+ "objOyster": {
+  "en": "Oyster",
+  "ar": "محارة",
+  "gender": "f",
+  "who": "Otter building a sandcastle after a rejection. Subdued",
+  "same_as": "Oyster"
+ },
+ "Thyme": {
+  "en": "Thyme",
+  "ar": "زعتر",
+  "gender": "f",
+  "who": "Goat, anxious, visits Jicama. Soft-spoken"
+ },
+ "Jicama": {
+  "en": "Jicama",
+  "ar": "خيكاما",
+  "gender": "m",
+  "who": "Polar bear, beach local. Chill, amused"
+ },
+ "Licorice": {
+  "en": "Licorice",
+  "ar": "عرقسوس",
+  "gender": "f",
+  "who": "Cat, Chard's sister. Lazy, dry, cranky when hungry"
+ },
+ "Cinnamon": {
+  "en": "Chard",
+  "ar": "سلق",
+  "gender": "m",
+  "who": "Tiger, Licorice's brother. Lazy, makes excuses"
+ },
+ "Olive": {
+  "en": "Olive",
+  "ar": "زيتون",
+  "gender": "m",
+  "who": "Bilby child. Hyper, shouts, bored"
+ },
+ "objOlive": {
+  "en": "Olive",
+  "ar": "زيتون",
+  "gender": "m",
+  "who": "Bilby child. Hyper, shouts, bored",
+  "same_as": "Olive"
+ },
+ "Achiote": {
+  "en": "Achiote",
+  "ar": "أناتو",
+  "gender": "m",
+  "who": "Guinea pig child, Olive's friend. Hyper, curious"
+ },
+ "Treacle": {
+  "en": "Treacle",
+  "ar": "دبس",
+  "gender": "f",
+  "who": "Mouse, Turnip's relative. Excited museum fan"
+ },
+ "Custard": {
+  "en": "Custard",
+  "ar": "كاسترد",
+  "gender": "m",
+  "who": "Porcupine with Treacle. Easygoing, \"Ya\""
+ },
+ "Granita": {
+  "en": "Granita",
+  "ar": "غرانيتا",
+  "gender": "f",
+  "who": "Mouse granny, Turnip's family. Lowercase, gentle"
+ },
+ "objGranita": {
+  "en": "Granita",
+  "ar": "غرانيتا",
+  "gender": "f",
+  "who": "Mouse granny, Turnip's family. Lowercase, gentle",
+  "same_as": "Granita"
+ },
+ "Fritter": {
+  "en": "Fritter",
+  "ar": "زلابية",
+  "gender": "m",
+  "who": "Mouse grandpa, with Granita. Lowercase, proud"
+ },
+ "objFritter": {
+  "en": "Fritter",
+  "ar": "زلابية",
+  "gender": "m",
+  "who": "Mouse grandpa, with Granita. Lowercase, proud",
+  "same_as": "Fritter"
+ },
+ "Rooffolk": {
+  "en": "Nutmeg",
+  "ar": "جوزة",
+  "gender": "nb",
+  "who": "Okapi, Teff's partner. Bubbly, forward",
+  "ar_gender": "f"
+ },
+ "objRooffolk": {
+  "en": "Nutmeg",
+  "ar": "جوزة",
+  "gender": "nb",
+  "who": "Okapi, Teff's partner. Bubbly, forward",
+  "ar_gender": "f",
+  "same_as": "Rooffolk"
+ },
+ "Rooffolk2": {
+  "en": "Teff",
+  "ar": "تيف",
+  "gender": "nb",
+  "who": "Nutmeg's partner. Romantic, polite, a bit shy",
+  "ar_gender": "m"
+ },
+ "Barley": {
+  "en": "Barley",
+  "ar": "شعير",
+  "gender": "m",
+  "who": "Old platypus. Rambling elder slang, nostalgic"
+ },
+ "Guac": {
+  "en": "Guac",
+  "ar": "غواكامولي",
+  "gender": "m",
+  "who": "Old capybara, complains youth skip dialogue. Slow, kindly"
+ },
+ "objGuac": {
+  "en": "Guac",
+  "ar": "غواكامولي",
+  "gender": "m",
+  "who": "Old capybara, complains youth skip dialogue. Slow, kindly",
+  "same_as": "Guac"
+ },
+ "Chips": {
+  "en": "Chips",
+  "ar": "شيبس",
+  "gender": "m",
+  "who": "Dolphin from the ocean province. Surfer-ish, relaxed"
+ },
+ "objChips": {
+  "en": "Chips",
+  "ar": "شيبس",
+  "gender": "m",
+  "who": "Dolphin from the ocean province. Surfer-ish, relaxed",
+  "same_as": "Chips"
+ },
+ "Miso": {
+  "en": "Miso",
+  "ar": "ميسو",
+  "gender": "f",
+  "who": "Owl the hero once babysat. Precise, overly formal teen"
+ },
+ "objMiso": {
+  "en": "Miso",
+  "ar": "ميسو",
+  "gender": "f",
+  "who": "Owl the hero once babysat. Precise, overly formal teen",
+  "same_as": "Miso"
+ },
+ "Pudding": {
+  "en": "Pudding",
+  "ar": "بودينغ",
+  "gender": "nb",
+  "who": "Name label only, no dialogue, gender unknown",
+  "ar_gender": "m"
+ },
+ "Allium": {
+  "en": "Allium",
+  "ar": "أليوم",
+  "gender": "nb",
+  "who": "Bug, spirit voice. Gently turns the hero down for a date",
+  "ar_gender": "m"
+ },
+ "Ardisia": {
+  "en": "Ardisia",
+  "ar": "أرديسيا",
+  "gender": "nb",
+  "who": "Bug, spirit voice. Reverent about holes and growing up",
+  "ar_gender": "m"
+ },
+ "Cordia": {
+  "en": "Cordia",
+  "ar": "كورديا",
+  "gender": "nb",
+  "who": "Bug, spirit voice. Stuttering, afraid to leave the hole",
+  "ar_gender": "m"
+ },
+ "Crinum": {
+  "en": "Crinum",
+  "ar": "كرينوم",
+  "gender": "nb",
+  "who": "Bug guard, spirit voice. Curt first, then friendly",
+  "ar_gender": "m"
+ },
+ "Fritillaria": {
+  "en": "Fritillaria",
+  "ar": "فريتيلاريا",
+  "gender": "nb",
+  "who": "Bug, spirit voice. Horrified by the hero's eyes",
+  "ar_gender": "m"
+ },
+ "Grewia": {
+  "en": "Grewia",
+  "ar": "غرويا",
+  "gender": "nb",
+  "who": "Bug, spirit voice. Vain, coos over the hero",
+  "ar_gender": "m"
+ },
+ "Ixora": {
+  "en": "Ixora",
+  "ar": "إكسورا",
+  "gender": "nb",
+  "who": "Bug, spirit voice. Trades items for \"delicious\" litter",
+  "ar_gender": "m"
+ },
+ "Malvaceae": {
+  "en": "Malvaceae",
+  "ar": "مالفاسيا",
+  "gender": "nb",
+  "who": "Bug, spirit voice. Gibberish, then speaks as \"we\"",
+  "ar_gender": "m"
+ },
+ "Melaleuca": {
+  "en": "Melaleuca",
+  "ar": "ميلاليوكا",
+  "gender": "nb",
+  "who": "Bug, spirit voice. Casual, curious about the surface",
+  "ar_gender": "m"
+ },
+ "Miconia": {
+  "en": "Miconia",
+  "ar": "ميكونيا",
+  "gender": "nb",
+  "who": "Bug, spirit voice. Loves eating colour",
+  "ar_gender": "m"
+ },
+ "Feastbug1": {
+  "en": "Pinguicula",
+  "ar": "بينغويكولا",
+  "gender": "nb",
+  "who": "Young bug, spirit voice. Idolises the Queen",
+  "ar_gender": "m"
+ },
+ "Feastbug2": {
+  "en": "Sphagnum",
+  "ar": "سفاغنوم",
+  "gender": "nb",
+  "who": "Bug, spirit voice. Worried about roots and the Queen",
+  "ar_gender": "m"
+ },
+ "Quercus": {
+  "en": "Quercus",
+  "ar": "كويركوس",
+  "gender": "f",
+  "who": "Bug, spirit voice, Prunus's old friend. Teasing, warm"
+ },
+ "objQuercus": {
+  "en": "Quercus",
+  "ar": "كويركوس",
+  "gender": "f",
+  "who": "Bug, spirit voice, Prunus's old friend. Teasing, warm",
+  "same_as": "Quercus"
+ },
+ "Wahlenbergia": {
+  "en": "Wahlenbergia",
+  "ar": "فالنبيرغيا",
+  "gender": "nb",
+  "who": "Bug, spirit voice. Respectful about the Queen",
+  "ar_gender": "m"
+ },
+ "Wisteria": {
+  "en": "Wisteria",
+  "ar": "ويستيريا",
+  "gender": "nb",
+  "who": "Bug living in Supper Woods. Serene, but giddy about Sweetbake",
+  "ar_gender": "m"
+ },
+ "objWisteria": {
+  "en": "Wisteria",
+  "ar": "ويستيريا",
+  "gender": "nb",
+  "who": "Bug living in Supper Woods. Serene, but giddy about Sweetbake",
+  "ar_gender": "m",
+  "same_as": "Wisteria"
+ },
+ "Letterbugs": {
+  "en": "Messenger Bugs",
+  "ar": "حشرات البريد",
+  "gender": "group",
+  "who": "Number gibberish; label for the Queen's messengers"
+ },
+ "-1": {
+  "en": "Whispers",
+  "ar": "همس",
+  "gender": "thing",
+  "who": "Voices whispering the hero's name before boss 3"
+ },
+ "Phonebooth": {
+  "en": "Phone booth",
+  "ar": "كشك الهاتف",
+  "gender": "thing",
+  "who": "Label, narration, menu prompts, and directions right/left/up/down"
+ },
+ "objPhonebooth": {
+  "en": "Phone booth",
+  "ar": "كشك الهاتف",
+  "gender": "thing",
+  "who": "Label, narration, menu prompts, and directions right/left/up/down",
+  "same_as": "Phonebooth"
+ },
+ "Game": {
+  "en": "System menu",
+  "ar": "النظام",
+  "gender": "thing",
+  "who": "Options, controls, pause and tutorial UI. Short labels, playful option values"
+ },
+ "objGame": {
+  "en": "System menu",
+  "ar": "النظام",
+  "gender": "thing",
+  "who": "Options, controls, pause and tutorial UI. Short labels, playful option values",
+  "same_as": "Game"
+ },
+ "area_name_translate": {
+  "en": "Area names",
+  "ar": "أسماء المناطق",
+  "gender": "thing",
+  "who": "Map names, also substituted inside sentences"
+ },
+ "keycode_to_string": {
+  "en": "Keyboard keys",
+  "ar": "مفاتيح لوحة المفاتيح",
+  "gender": "thing",
+  "who": "PC key names, not shown on Switch"
+ },
+ "gamepad_to_string": {
+  "en": "Gamepad buttons",
+  "ar": "أزرار وحدة التحكم",
+  "gender": "thing",
+  "who": "Button names"
+ },
+ "collection_generate": {
+  "en": "Collection screen",
+  "ar": "المجموعة",
+  "gender": "thing",
+  "who": "Item titles and descriptions"
+ },
+ "color_comment_name": {
+  "en": "Colour names",
+  "ar": "أسماء الألوان",
+  "gender": "thing",
+  "who": "Substituted into Quinoa's critique; {0} = base colour"
+ },
+ "mail_hint": {
+  "en": "Letter addresses",
+  "ar": "عناوين الرسائل",
+  "gender": "thing",
+  "who": "Quoted addresses, clues; keep the quotation marks"
+ },
+ "Record_player": {
+  "en": "Song titles",
+  "ar": "أسماء المقطوعات",
+  "gender": "thing",
+  "who": "Record player list and prompt"
+ },
+ "objRecord_player": {
+  "en": "Song titles",
+  "ar": "أسماء المقطوعات",
+  "gender": "thing",
+  "who": "Record player list and prompt",
+  "same_as": "Record_player"
+ },
+ "objBrushprop": {
+  "en": "The Brush",
+  "ar": "الفرشاة",
+  "gender": "thing",
+  "who": "Item popups: first line \"YOU GOT\", second line in objDog"
+ },
+ "Brushprop": {
+  "en": "The Brush",
+  "ar": "الفرشاة",
+  "gender": "thing",
+  "who": "Item popups: first line \"YOU GOT\", second line in objDog",
+  "same_as": "objBrushprop"
+ },
+ "Plantbuy": {
+  "en": "Plant Exchange items",
+  "ar": "مقايضة النباتات",
+  "gender": "thing",
+  "who": "Purchase labels and prompt"
+ },
+ "objPlantbuy": {
+  "en": "Plant Exchange items",
+  "ar": "مقايضة النباتات",
+  "gender": "thing",
+  "who": "Purchase labels and prompt",
+  "same_as": "Plantbuy"
+ },
+ "Gallerypainting": {
+  "en": "Painting labels",
+  "ar": "أسماء اللوحات",
+  "gender": "thing",
+  "who": "Quoted title, then \"by\" artist; must match credits 13213-13223"
+ },
+ "objSceneManager": {
+  "en": "Chapter titles",
+  "ar": "عناوين الفصول",
+  "gender": "thing",
+  "who": "Chapter number and title cards"
+ },
+ "mentioned:Parsley": {
+  "en": "Parsley",
+  "ar": "بقدونس",
+  "gender": "m",
+  "who": "Hummus's friend who died; loved plants"
+ },
+ "mentioned:Mustard": {
+  "en": "Mustard",
+  "ar": "خردل",
+  "gender": "f",
+  "who": "Past wielder, wolf (NOTES 269); abstract art"
+ },
+ "mentioned:Almond": {
+  "en": "Almond",
+  "ar": "لوزة",
+  "gender": "f",
+  "who": "Classic past wielder"
+ },
+ "mentioned:Carrot": {
+  "en": "Carrot",
+  "ar": "جزر",
+  "gender": "m",
+  "who": "Experimental past wielder"
+ },
+ "mentioned:Parfait": {
+  "en": "Parfait",
+  "ar": "بارفيه",
+  "gender": "f",
+  "who": "Heroic, colourful past wielder"
+ },
+ "mentioned:Quindim": {
+  "en": "Quindim",
+  "ar": "كينديم",
+  "gender": "f",
+  "who": "Classic painter; only French marks her female"
+ },
+ "mentioned:Donut": {
+  "en": "Donut",
+  "ar": "دونات",
+  "gender": "f",
+  "who": "Classic painter; female in Russian only"
+ },
+ "mentioned:Lasagna": {
+  "en": "Lasagna",
+  "ar": "لازانيا",
+  "gender": "f",
+  "who": "Classic painter; English gives no pronoun"
+ },
+ "mentioned:Manicotti": {
+  "en": "Manicotti",
+  "ar": "مانيكوتي",
+  "gender": "m",
+  "who": "Classic painter; gender unknown, avoid marking"
+ },
+ "mentioned:Cocoa": {
+  "en": "Cocoa",
+  "ar": "كاكاو",
+  "gender": "f",
+  "who": "Classic painter from a faraway land"
+ },
+ "mentioned:Falafel": {
+  "en": "Falafel",
+  "ar": "فلافل",
+  "gender": "m",
+  "who": "Classic painter"
+ },
+ "mentioned:Fries": {
+  "en": "Fries",
+  "ar": "فرايز",
+  "gender": "m",
+  "who": "Classic painter; gender unknown, avoid marking"
+ },
+ "mentioned:Vanilla": {
+  "en": "Vanilla",
+  "ar": "فانيلا",
+  "gender": "f",
+  "who": "Classic painter, Marzipan's favourite"
+ },
+ "mentioned:Plantain": {
+  "en": "Plantain",
+  "ar": "موز",
+  "gender": "m",
+  "who": "Classic painter who suffered mental illness"
+ },
+ "mentioned:Corn": {
+  "en": "Corn",
+  "ar": "ذرة",
+  "gender": "f",
+  "who": "Classic painter; female in French and Italian only"
+ },
+ "mentioned:Cookie": {
+  "en": "Cookie",
+  "ar": "كوكي",
+  "gender": "f",
+  "who": "Kitten in the painting Hidden Kitten"
+ }
+}

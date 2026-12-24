@@ -11,6 +11,8 @@
  *               typewriter effect runs right to left and lines are right-aligned. Per-character effects (colour, shake)
  *               stay on their letters because the character index does not change.
  *
+ * name_hook   - name entry screen, one slot per letter: slots are filled from the right when the name is Arabic.
+ *
  * Only position-independent code, no data sections (tools/exefs_patch.py checks). */
 typedef unsigned char u8;
 typedef unsigned int u32;
@@ -154,6 +156,15 @@ __attribute__((section(".text.draw_hook"), used)) void draw_hook(YYValue *x, con
 {
     if (arabic_utf8(string_of(text))) {
         x->v.d = 2 * number(centre) - number(x);
+        x->kind = 0;
+    }
+}
+
+/* x of a slot, the name, room_width: the row of slots is centred in the room */
+__attribute__((section(".text.name_hook"), used)) void name_hook(YYValue *x, const YYValue *name, const YYValue *width)
+{
+    if (arabic_utf8(string_of(name))) {
+        x->v.d = number(width) - number(x);
         x->kind = 0;
     }
 }

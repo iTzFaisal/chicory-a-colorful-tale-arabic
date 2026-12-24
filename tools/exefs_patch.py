@@ -17,18 +17,25 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 BUILD_ID = "5D58CE70122F7024CA79114E036239B3A020CF34"
-CAVE, CAVE_END = 0x465830, 0x465F70     # gml_Script_string_gendered_gml_Object_objStringchecker_Step_0
+CAVE, CAVE_END = 0x465830, 0x4695A0     # scripts of objStringchecker, from string_gendered_gml_Object_objStringchecker_Step_0
 SET_STRING = 0x2B74790                  # YYSetString(RValue*, const char*)
 CALL_BUILTIN = 0x2B6E140                # YYGML_CallLegacyFunction(self, other, result, argc, id, args)
 
-LINES = 0x2C01E88                       # line splitter, end of the success path (the error exit joins one instruction
-                                        # later with garbage in x22); x22 = line list {next, u32*}
+LINES = 0x2C01E8C                       # line splitter, common epilogue. x22 is garbage on the "unable to fit" exit, but
+                                        # [sp, #0x18] always holds the line list {next, u32*} ...
+EMPTY = 0x2C01E84                       # ... except for empty strings, which enter the epilogue from here
 TEXT = 0xF8734                          # draw_text_animate, after string_Hash_to_newline; sp+0x320 = text
 DRAW = 0xFAC28                          # draw_text_animate, bl CALL_BUILTIN (draw_text_transformed_colour)
 LINE_H = (0x2BA5EA0, 0x2BA6058)         # font loader: line height = max(glyph height); see patches()
-ORIG = {LINES: 0xF9000ED7,              # str x23, [x22, #0x18]
+NAME = 0xDBA6D4                         # objNameentry Draw, bl CALL_BUILTIN (string_length(name)) in the slot loop
+GENDER = 0x2DF1D8                       # gendered_language(), start of "return false": jumps to "return true", so the game asks for
+                                        # the player's gender and uses masculine$feminine$neutral lines
+ORIG = {LINES: 0xA9484FF4,              # ldp x20, x19, [sp, #0x80]
+        EMPTY: 0xB90002FF,              # str wzr, [x23]
         TEXT: 0x528002C8,               # mov w8, #0x16
         DRAW: 0x94000000 | (CALL_BUILTIN - DRAW) // 4 & 0x3FFFFFF,
+        NAME: 0x94000000 | (CALL_BUILTIN - NAME) // 4 & 0x3FFFFFF,
+        GENDER: 0x52800228,
         **{a: 0x6B0B019F for a in LINE_H}}   # cmp w12, w11
 
 
@@ -70,12 +77,12 @@ def compile_hook():
     entry = {}
     for n, info, _, shndx, val, _ in syms:
         nm = b[strtab + n:].split(b"\0")[0].decode()
-        if nm in ("lines_hook", "text_hook", "draw_hook"):
+        if nm in ("lines_hook", "text_hook", "draw_hook", "name_hook"):
             entry[nm] = base[shndx] + val
-    assert len(entry) == 3
+    assert len(entry) == 4
     (HERE / "rtl_hook.bin").write_bytes(blob)
     (HERE / "rtl_hook.json").write_text(json.dumps(entry))
-    print(f"rtl_hook.bin: {len(blob)} bytes of {CAVE_END - CAVE - 0x60}", entry)
+    print(f"rtl_hook.bin: {len(blob)} bytes of {CAVE_END - CAVE - 0x100}", entry)
 
 
 def branch(frm, to, link=False):
@@ -88,11 +95,12 @@ def patches():
     ks = Ks(KS_ARCH_ARM64, KS_MODE_LITTLE_ENDIAN)
     fn = (HERE / "rtl_hook.bin").read_bytes()
     e = json.loads((HERE / "rtl_hook.json").read_text())
-    body = CAVE + 0x80                  # stubs first, compiled code after them
+    body = CAVE + 0x100                 # stubs first, compiled code after them
     src = f"""
-        str  x23, [x22, #0x18]
-        ldr  x0, [x22]
+        ldr  x0, [sp, #0x18]
+        ldr  x0, [x0]
         bl   #{body + e['lines_hook']:#x}
+        ldp  x20, x19, [sp, #0x80]
         b    #{LINES + 4:#x}
     text:
         add  x0, sp, #0x320
@@ -115,12 +123,33 @@ def patches():
         ldp  x2, x3, [sp, #0x10]
         ldp  x0, x1, [sp], #0x40
         b    #{CALL_BUILTIN:#x}
+    empty:
+        str  wzr, [x23]
+        str  x23, [x22, #0x18]
+        str  x22, [sp, #0x18]
+        b    #{LINES:#x}
+    name:
+        stp  x0, x1, [sp, #-0x40]!
+        stp  x2, x3, [sp, #0x10]
+        stp  x4, x5, [sp, #0x20]
+        str  x30, [sp, #0x30]
+        add  x0, sp, #0x5c8
+        ldr  x1, [x5]
+        add  x2, sp, #0x5f8
+        bl   #{body + e['name_hook']:#x}
+        ldr  x30, [sp, #0x30]
+        ldp  x4, x5, [sp, #0x20]
+        ldp  x2, x3, [sp, #0x10]
+        ldp  x0, x1, [sp], #0x40
+        b    #{CALL_BUILTIN:#x}
     """
     stub = bytes(ks.asm(src, CAVE)[0])
-    assert len(stub) == 23 * 4, len(stub)
+    assert len(stub) == 41 * 4, len(stub)
     assert body + len(fn) <= CAVE_END, "hook does not fit"
-    return [(LINES, branch(LINES, CAVE)), (TEXT, branch(TEXT, CAVE + 4 * 4)), (DRAW, branch(DRAW, CAVE + 10 * 4, link=True)),
-            (CAVE, stub), (body, fn),
+    return [(LINES, branch(LINES, CAVE)), (EMPTY, branch(EMPTY, CAVE + 24 * 4)),
+            (TEXT, branch(TEXT, CAVE + 5 * 4)), (DRAW, branch(DRAW, CAVE + 11 * 4, link=True)),
+            (NAME, branch(NAME, CAVE + 28 * 4, link=True)),
+            (GENDER, branch(GENDER, 0x2DF218)), (CAVE, stub), (body, fn),
             # cmp w12, #1: the first glyph sets the line height. All cells of every font are equally high, except our
             # Arabic ones, which hang lower
             *((a, struct.pack("<I", 0x7100059F)) for a in LINE_H)]

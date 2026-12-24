@@ -5,6 +5,8 @@ Title `0100DEC01622A000`, game version **1.0.4** (v262144), build id `5D58CE7012
 Delivery: `romfs/game.win` + `romfs/data/text.csv` + one ExeFS IPS, released as binary patches + a one-click installer (the
 built files hold game data: never publish `dist/iTzFaisal-Arabic`). Follow `text/GUIDE.md` for any text.
 
+Released: v1.0 at `iTzFaisal/chicory-a-colorful-tale-arabic` (zip sha256 `6f7ca260...bf98a895`). `REDDIT_POST.md` + `work/reddit/` are local only.
+
 ## Running the tools
 Run from the repo root with `uv run` and `PYTHONUTF8=1`. Write scripts containing Arabic or backslashes with a file tool,
 not shell heredocs.

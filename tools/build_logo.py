@@ -1,12 +1,14 @@
 """Arabic title logo: the brush paints "هندباء" from right to left.
 
-work/logo/in/<sprite>_<frame>.png (tools/utmt/exportlogo.csx, full 700x394 frames) -> work/logo/out/ (same names), put back
-by tools/utmt/inject.csx: the big frames into their own atlas slots (same size), sprLogo_2 onto the Arabic font page. The frames are mirrored, the Latin letters are removed and
+work/logo/in/<sprite>_<frame>.png (tools/utmt/exportlogo.csx, full 700x394 frames) -> work/logo/out/ (same names), put packed on one
+new texture page (work/fonts/logo_page.png + logo_items.json) that tools/utmt/inject.csx adds to game.win. The game's own
+pages stay untouched, so the release patch holds none of their art. The frames are mirrored, the Latin letters are removed and
 hollow Arabic letters drawn in their place; sprLogo_2 ("A COLORFUL TALE") becomes "حكاية ملونة".
 
   uv run tools/build_logo.py [--sheet work/logo.png]
 """
 import argparse
+import json
 import math
 import sys
 from pathlib import Path
@@ -131,6 +133,28 @@ def build():
         im = np.zeros((H, W, 4), np.uint8)
         im[..., 3] = a
         Image.fromarray(im).save(OUT / p.name)
+    pack()
+
+
+def pack(size=(4096, 2048), pad=2):
+    """logo_items.json: {sprite: [[x, y, w, h, target x, target y], ... per frame]}"""
+    frames = []
+    for p in OUT.glob("*.png"):
+        im = Image.open(p)
+        box = im.getbbox() or (0, 0, 2, 2)
+        name, i = p.stem.rsplit("_", 1)
+        frames.append((box[3] - box[1], name, int(i), box, im.crop(box)))
+    page, items, x, y, row = Image.new("RGBA", size), {}, pad, pad, 0
+    for h, name, i, box, im in sorted(frames, key=lambda f: (-f[0], f[1], f[2])):
+        if x + im.width + pad > size[0]:
+            x, y, row = pad, y + row + pad, 0
+        assert y + h + pad <= size[1], "logo page is full"
+        page.paste(im, (x, y))
+        items.setdefault(name, {})[i] = [x, y, im.width, h, box[0], box[1]]
+        x, row = x + im.width + pad, max(row, h)
+    page.save(ROOT / "work/fonts/logo_page.png")
+    (ROOT / "work/fonts/logo_items.json").write_text(json.dumps({n: [f[i] for i in range(len(f))] for n, f in items.items()}))
+    print(f"logo_page.png: {len(frames)} frames, {y + row}/{size[1]} rows used")
 
 
 if __name__ == "__main__":

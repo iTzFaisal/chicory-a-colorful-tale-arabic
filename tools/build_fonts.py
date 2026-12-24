@@ -102,28 +102,9 @@ def build():
         meta[name] = {"region": [left, top, WIDTH, height], "glyphs": sorted(glyphs)}
         tops[col] += height
     assert max(tops) <= PAGE, f"page overflow: {tops}"
-    logo = place_logo(atlas, tops)
-    (ROOT / "work/fonts/logo_items.json").write_text(json.dumps(logo))
     Image.fromarray(atlas).save(ROOT / "work/fonts/arabic_page.png")
     (ROOT / "work/fonts/arabic_fonts.json").write_text(json.dumps(meta))
     print(f"arabic_page.png: {tops}/{PAGE} rows used")
-
-
-def place_logo(atlas, tops):
-    """logo subtitle frames (tools/build_logo.py) into the free space: [frame, x, y, w, h, target x, target y]"""
-    out, x, y, row = [], PAD, tops[0] + PAD, 0
-    for i in range(10):
-        im = np.array(Image.open(ROOT / f"work/logo/out/sprLogo_2_{i}.png"))
-        ys, xs = np.nonzero(im[..., 3])
-        x0, x1, y0, y1 = (xs.min(), xs.max() + 1, ys.min(), ys.max() + 1) if len(xs) else (0, 2, 0, 2)
-        w, h = int(x1 - x0), int(y1 - y0)
-        if x + w + PAD > WIDTH:
-            x, y, row = PAD, y + row + PAD, 0
-        assert y + h + PAD <= PAGE, "no room for the logo subtitle"
-        atlas[y:y + h, x:x + w] = im[y0:y1, x0:x1]
-        out.append([i, x, y, w, h, int(x0), int(y0)])
-        x, row = x + w + PAD, max(row, h)
-    return out
 
 
 def draw(name, text, meta=None, atlas=None, bg=(40, 60, 110)):

@@ -68,34 +68,24 @@ foreach (var p in doc.RootElement.EnumerateObject())
     Console.WriteLine($"{p.Name}: {font.Glyphs.Count} glyphs, region {string.Join(",", r)} on texture {Data.EmbeddedTextures.IndexOf(page)} ({page.TextureData.Image.Format})");
 }
 
-// Title logo. Frames are mirrored versions of the originals: same size, so they go back into their own slots.
-var logoDir = Path.Combine(dir, "..", "logo", "out");
+// Title logo (tools/build_logo.py): all frames on a new page of their own
 int n = 0;
-foreach (var name in new[] { "sprLogo", "sprLogo_alt" })
+UndertaleEmbeddedTexture logoPage = null;
+var items = JsonDocument.Parse(File.ReadAllText(Path.Combine(dir, "logo_items.json")));
+foreach (var p in items.RootElement.EnumerateObject())
 {
-    var spr = Data.Sprites.ByName(name);
-    for (int i = 0; i < spr.Textures.Count; i++)
+    var spr = Data.Sprites.ByName(p.Name);
+    logoPage ??= AddPage(Path.Combine(dir, "logo_page.png"), spr.Textures[0].Texture.TexturePage);
+    int i = 0;
+    foreach (var e in p.Value.EnumerateArray())
     {
-        var t = spr.Textures[i].Texture;
-        int tx = t.BoundingWidth - t.TargetX - t.TargetWidth;
-        using var full = new ImageMagick.MagickImage(Path.Combine(logoDir, $"{name}_{i}.png"));
-        full.Crop(new ImageMagick.MagickGeometry(tx, t.TargetY, t.TargetWidth, t.TargetHeight));
-        full.ResetPage();
-        t.TargetX = (ushort)tx;
-        t.ReplaceTexture(full);
+        var v = e.EnumerateArray().Select(q => q.GetInt32()).ToArray();
+        var old = spr.Textures[i].Texture;
+        var it = AddItem(logoPage, v[0], v[1], v[2], v[3]);
+        it.TargetX = (ushort)v[4]; it.TargetY = (ushort)v[5];
+        it.BoundingWidth = old.BoundingWidth; it.BoundingHeight = old.BoundingHeight;
+        spr.Textures[i++].Texture = it;
         n++;
     }
-}
-var sub = Data.Sprites.ByName("sprLogo_2");
-var items = JsonDocument.Parse(File.ReadAllText(Path.Combine(dir, "logo_items.json")));
-foreach (var e in items.RootElement.EnumerateArray())
-{
-    var v = e.EnumerateArray().Select(q => q.GetInt32()).ToArray();
-    var old = sub.Textures[v[0]].Texture;
-    var it = AddItem(page, v[1], v[2], v[3], v[4]);
-    it.TargetX = (ushort)v[5]; it.TargetY = (ushort)v[6];
-    it.BoundingWidth = old.BoundingWidth; it.BoundingHeight = old.BoundingHeight;
-    sub.Textures[v[0]].Texture = it;
-    n++;
 }
 Console.WriteLine($"logo: {n} sprite frames");

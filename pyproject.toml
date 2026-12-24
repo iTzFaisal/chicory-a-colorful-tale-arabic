@@ -1,0 +1,13 @@
+[project]
+name = "chicory-a-colorful-tale-arabic"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "capstone>=5.0.9",
+    "fonttools>=4.69.1",
+    "freetype-py>=2.5.1",
+    "keystone-engine>=0.9.2",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "uharfbuzz>=0.57.0",
+]

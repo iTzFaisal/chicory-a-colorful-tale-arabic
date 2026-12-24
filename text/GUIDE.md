@@ -53,6 +53,8 @@ governs أنت + verb. Groups: masculine plural. Player answers ("Dog" choices) 
 - `/` in BardLyrics separates two sung lines: keep it.
 
 ## Decided after wave 1
+Temple graffiti (13120, 13120x, 13127-13131, 13146) is drawn over fixed spots right of the line's middle: the word it replaces (الحقيقة, قلوب) must sit in the right half of 13119 and 13168, and 13127 must stay very short.
+Ids 13182 and 13183 are swapped on purpose: they sit on a circle that Arabic reads counter-clockwise, and the main reading must be نبحث عن صلة في كل اتجاه.
 Arrows `<` `>` are mirrored by the game hook: write `لعبة جديدة >` to get a left arrow at the left end, `< المتابعة` for a right arrow at the right end.
 Kids (Beans' lost ones)=الصغار, their folks=أهلهم, hold the button=الضغط المستمر, artstyle=أسلوب (Brush Style=نمط), max hits=الحد الأقصى للضربات, extracting colors=استخلاص الألوان,
 bard=منشد, grow brushes=زراعة الفرش, timelapse=التسجيل السريع, gender options=المذكر/المؤنث/المحايد, "Hey!"=أهلًا! or اسمع/اسمعي by tone, Um/Uh=إممم, Yeah=نعم/أجل (UI: نعم), Heh=هه, name ???=؟؟؟.
